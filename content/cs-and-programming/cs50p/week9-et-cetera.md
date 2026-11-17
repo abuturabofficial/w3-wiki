@@ -796,10 +796,10 @@ countdown(5)
 
 Every recursive function must have two parts:
 
-- A **base case** --- A condition that stops the recursion
-- A **recursive case** --- The function calling itself with a modified argument.
+- A **base case** — A condition that stops the recursion
+- A **recursive case** — The function calling itself with a modified argument.
 
-Without a base case, the function would call itself forever, causing a stack overflow error.
+Without a base case, the function would call itself forever, causing a Stack Overflow error.
 
 <u>Example</u>:
 
@@ -818,7 +818,7 @@ print(factorial(5))
 ```
 
 > [!IMPORTANT]
-> The base case is crucial. Always make sure your recursive function has a condition that willl eventually be met.
+> The base case is crucial. Always make sure your recursive function has a condition that will eventually be met.
 
 ### Recursion Depth Limit
 
@@ -838,19 +838,19 @@ print(sys.getrecursionlimit())
 ```
 
 > [!WARNING]
-> Increasing the recursion limit should be done with caution. For very deep recursion. consider using iteration instead.
+> Increasing the recursion limit should be done with caution. For very deep recursion. Consider using iteration instead.
 
 ---
 
 # References
 
 - Python Sets via [W3Schools](https://www.w3schools.com/python/python_sets.asp)
-- Python --- Global Variables via [W3Schools](https://www.w3schools.com/python/python_variables_global.asp)
+- Python — Global Variables via [W3Schools](https://www.w3schools.com/python/python_variables_global.asp)
 - Python `argparse` Module via [W3Schools](https://www.w3schools.com/python/ref_module_argparse.asp)
-- Python --- unpacking via [Real Python](https://realpython.com/ref/glossary/unpacking/)
+- Python — unpacking via [Real Python](https://realpython.com/ref/glossary/unpacking/)
 - Unpacking in Python, Simply Explained via [Ivan R | Medium.com](https://medium.com/@irbbb/unpacking-in-python-simply-explained-92dc53841ba0)
-- Python --- *args and **kwargs via [W3Schools](https://www.w3schools.com/python/python_args_kwargs.asp)
-- Python --- map() Function via [W3Schools](https://www.w3schools.com/python/ref_func_map.asp)
+- Python — *args and **kwargs via [W3Schools](https://www.w3schools.com/python/python_args_kwargs.asp)
+- Python — map() Function via [W3Schools](https://www.w3schools.com/python/ref_func_map.asp)
 - List Comprehension in Python Explained for Beginners via [freeCodeCamp](https://www.freecodecamp.org/news/list-comprehension-in-python/)
 - filter() via [Real Python](https://realpython.com/ref/builtin-functions/filter/)
 - How the Python Lambda Function Works – Explained with Examples via [freeCodeCamp](https://www.freecodecamp.org/news/python-lambda-function-explained/)
